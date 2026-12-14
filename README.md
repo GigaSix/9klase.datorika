@@ -1,7 +1,5 @@
 # 9klase.datorika
-if a <= 0 or b <= 0:
-    print("Kļūda: malu garumiem jābūt lielākiem par 0.")
-    return
-
-p = aprēķināt_perimetru(a, b)
-print(f"Perimetrs P = {p}")
+a = float(input("Mala a:"))
+b = float(input("Mala b:"))
+p= 2* (a+b)
+print("Perimetrs:", p)
